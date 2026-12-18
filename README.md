@@ -1,5 +1,1 @@
-<div align=”center”> 
-<p> hiii my name is tiffany <br> </p>
-<p> i use she/her pronouns </p>
-<p> read my rentry to join my cult and make sacrifices to reigen and mob 😉 if you feel me </p>
- <img src=“https://i.pinimg.com/736x/8f/9f/40/8f9f405fe30739b15853fff3dd771f11.jpg“ width=“50%”> 
+my friend angie told me to make this repository thing but tbh its too hard so im refusing to use it. if you wanna boycott with me... STAND UP AND PUT YOUR FISTS UP!!! ITS TIME TO GO BACK TO OUR NEANDERTHAL ROOTS! SAYYYY HUT
